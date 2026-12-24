@@ -91,3 +91,7 @@ One bug, one feature, or steps that each need the one before. The skill says so 
 | [`scripts/swarm-stats.py`](skills/agent-swarm-for-opus-5-6/scripts/swarm-stats.py) | Who is idle, and how many tokens have burned. Reads local logs, sends nothing |
 
 To stop a run, press `Esc` and tell it to stop all agents.
+
+## License
+
+[MIT](LICENSE)
